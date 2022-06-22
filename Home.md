@@ -2,4 +2,4 @@
 
 Here's some text! Woo hoo!
 
-There's another page [over here](/another-page). You should go look.
+There's another page [[over here|another-page]]. You should go look.
